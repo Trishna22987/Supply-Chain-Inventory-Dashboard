@@ -82,6 +82,10 @@ supply-chain-inventory-dashboard/
 
 ## Dashboard Pages
 
+## Dashboard Preview
+
+![Supply Chain Inventory Dashboard - Executive Overview](docs/dashboard_screenshots/executive_overview.png)
+
 ### Executive Overview
 
 High-level KPI cards and trends for sales value, inventory value, stockouts, reorder alerts, and supplier lead time.
