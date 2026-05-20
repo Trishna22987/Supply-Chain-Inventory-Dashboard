@@ -15,6 +15,7 @@ SELECT
     inventory_level,
     reorder_point,
     reorder_quantity,
+    supplier_lead_time_days,
     stockout_flag,
     unit_cost,
     unit_price,
