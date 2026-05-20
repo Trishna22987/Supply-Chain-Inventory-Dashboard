@@ -1,0 +1,2 @@
+total_records,sku_count,warehouse_count,supplier_count,total_units_sold,total_sales_value,inventory_value,stockout_events,stockout_rate_pct,reorder_alerts,avg_supplier_lead_time_days
+91250,50,5,10,1829979,33426337.22,525243991.12,0,0.0,5041,7.98

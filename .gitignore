@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+data/raw/*.csv
+data/raw/*.xlsx
+database/*.db
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!database/.gitkeep
+!reports/.gitkeep
+!powerbi/.gitkeep
